@@ -260,3 +260,36 @@ ls --color=auto
 mkdir client/src
 mv index.html client/src
 find
+mv index.js client.src
+ls --color=auto
+rmdir client.src
+rm client.src
+ls --color=auto
+mv index.js client/src
+mv index.js client/src
+ls --color=auto
+cd client
+ls --color=auto
+cd src
+ls --color=auto
+cd ..
+cd ..
+ls --color=auto
+ls --color=auto
+fonts
+cd fonts
+ls --color=auto
+cd..
+cd ..
+cd client
+ls --color=auto
+cd src
+ls --color=auto
+cd ..
+cd ..
+cd images
+ls --color=auto
+cd ..
+touch index.js
+ls --color=auto
+mv index.js client/src
