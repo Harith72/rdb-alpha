@@ -186,3 +186,7 @@ ls --color=auto ==help
 ls --color=auto --help
 ls --color=auto -l
 ls --color=auto -a
+cd ..
+cd .
+cd /workspace/project/website
+cd .
