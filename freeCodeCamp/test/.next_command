@@ -136,3 +136,14 @@ clear
 ls --color=auto
 cd node_modules
 ls --color=auto
+=l ls
+=lls
+=ls
+ls --color=auto =l
+ls --color=auto
+=l
+-l
+-l ls
+-ls
+-lls
+ls --color=auto -l
