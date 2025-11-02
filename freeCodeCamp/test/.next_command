@@ -181,3 +181,6 @@ ls --color=auto
 touch .gitignore
 ls --color=auto
 ls --color=auto
+ls --color=auto -l
+ls --color=auto ==help
+ls --color=auto --help
