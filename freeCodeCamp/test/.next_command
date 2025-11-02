@@ -148,3 +148,4 @@ ls --color=auto
 -lls
 ls --color=auto -l
 cd has
+ls --color=auto
