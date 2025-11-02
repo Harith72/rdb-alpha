@@ -233,3 +233,4 @@ cd website
 cd website
 cd ..
 ls --color=auto
+rm header.png
