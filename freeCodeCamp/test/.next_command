@@ -126,3 +126,9 @@ pwd
 ls --color=auto
 cd ..
 ls --color=auto
+more packges.json
+cd ..
+cd freeCodeCamp
+ls --color=auto
+more packge.json
+more package.json
