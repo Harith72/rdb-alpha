@@ -206,3 +206,9 @@ touch freeCodeCamp.svg
 rm FreeCodeCamp.svg
 ls --color=auto
 ls --color=auto
+mkdir inages
+ls --color=auto
+rm inages
+rmdir inages
+ls --color=auto
+mkdir images
