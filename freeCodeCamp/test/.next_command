@@ -229,3 +229,6 @@ cp header.png images
 cp footer.jpeg images
 cd images
 ls --color=auto
+cd website
+cd website
+cd ..
