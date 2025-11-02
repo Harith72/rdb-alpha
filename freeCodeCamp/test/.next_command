@@ -326,3 +326,5 @@ mv images/footer.jpe client/assets/images
 mv images/footer.jpeg client/assets/images
 find
 rmdir images
+rmdir images
+rm images/background.jpg
