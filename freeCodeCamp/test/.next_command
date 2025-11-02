@@ -212,3 +212,5 @@ rm inages
 rmdir inages
 ls --color=auto
 mkdir images
+ls --color=auto
+ls --color=auto
