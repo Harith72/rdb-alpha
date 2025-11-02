@@ -222,3 +222,4 @@ cd .
 cd .
 cd ../..
 cd website
+ls --color=auto
