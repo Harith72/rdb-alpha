@@ -243,3 +243,4 @@ mv menlo.font menlo.ttf
 mv menlo.ttf menklo.otf
 ls --color=auto
 mv menklo.otf menlo.otf
+ls --color=auto
