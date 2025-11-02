@@ -147,3 +147,4 @@ ls --color=auto
 -ls
 -lls
 ls --color=auto -l
+cd has
