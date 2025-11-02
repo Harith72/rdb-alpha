@@ -117,3 +117,4 @@ helo
 echo
 echo hello terminal
 pwd
+ls --color=auto
