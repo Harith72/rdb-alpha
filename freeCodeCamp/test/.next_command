@@ -203,3 +203,6 @@ ls --color=auto
 touch CodeRoad.svg
 touch FreeCodeCamp.svg
 touch freeCodeCamp.svg
+rm FreeCodeCamp.svg
+ls --color=auto
+ls --color=auto
