@@ -133,3 +133,4 @@ ls --color=auto
 more packge.json
 more package.json
 clear
+ls --color=auto
