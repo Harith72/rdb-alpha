@@ -201,3 +201,5 @@ ls --color=auto
 touch CodeAlly.svg
 ls --color=auto
 touch CodeRoad.svg
+touch FreeCodeCamp.svg
+touch freeCodeCamp.svg
