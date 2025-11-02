@@ -330,3 +330,13 @@ rmdir images
 rm images/background.jpg
 rmdir images
 ls --color=auto
+mkdir client/src/assets/icons
+mkdir mkdir client/assets/icons
+ls --color=auto
+__vsc_prompt_cmd_original
+ls --color=auto
+rm mkdir
+rmdir mkdir
+mv client/assets/icons
+mv client/assets/icons
+mkdir client/assets/icons
